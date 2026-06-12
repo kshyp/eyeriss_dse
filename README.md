@@ -20,7 +20,7 @@ This project demonstrates an alternative workflow:
 4. **Area-constrained DSE** — searches thousands of configs and returns Pareto-optimal architectures
 5. **SystemC validation** — run the top-N candidates through the real simulator
 
-![Methodology](linkedin_methodology.png)
+![Methodology](methodology.png)
 
 ---
 
@@ -73,7 +73,7 @@ The DSE found a config at **the same die area** that dominates it on all three o
 
 The optimization is not "throw more silicon at it" — it's a better use of the same area via row-stationary dataflow and tighter memory sizing.
 
-![Pareto Front](linkedin_pareto.png)
+![Pareto Front](pareto.png)
 
 ---
 
