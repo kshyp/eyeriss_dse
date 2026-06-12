@@ -1,0 +1,41 @@
+{
+  "pe_array": {
+    "rows": 80,
+    "cols": 72,
+    "pe_freq_mhz": 1000,
+    "ops_per_cycle": 16,
+    "precision": "int8",
+    "dataflow_type": "output_stationary",
+    "control_overhead_pct": 0.01,
+    "pass_control_cycles": 0
+  },
+  "memory": {
+    "l1_sram_kb": 256,
+    "l2_sram_kb": 225280,
+    "dram_bw_gbps": 80000,
+    "sram_bw_gbps": 80000,
+    "glb_broadcast_bw_gbps": 80000,
+    "l1_latency_cycles": 1,
+    "l2_latency_cycles": 1,
+    "dram_latency_cycles": 1
+  },
+  "noc": {
+    "topology": "mesh",
+    "routing": "xy",
+    "flit_width": 512,
+    "link_latency_cycles": 1,
+    "router_delay_cycles": 1,
+    "pj_per_flit_per_hop": 0.1
+  },
+  "workload": {
+    "type": "conv2d",
+    "batch_size": 1,
+    "input_channels": 3,
+    "output_channels": 64,
+    "kernel_size": 7,
+    "input_height": 224,
+    "input_width": 224,
+    "stride": 2,
+    "padding": 3
+  }
+}

@@ -1,0 +1,10 @@
+build/
+.venv/
+models_test/
+models_test_onnx/
+models_e2e/
+__pycache__/
+*.pyc
+*.so
+.pytest_cache/
+*.parquet

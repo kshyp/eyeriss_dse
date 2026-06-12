@@ -1,0 +1,29 @@
+{
+  "pe_array": {
+    "rows": 16,
+    "cols": 16,
+    "pe_freq_mhz": 1000,
+    "ops_per_cycle": 16,
+    "precision": "int8"
+  },
+  "memory": {
+    "l1_sram_kb": 64,
+    "l2_sram_kb": 2048,
+    "dram_bw_gbps": 64,
+    "sram_bw_gbps": 256
+  },
+  "noc": {
+    "topology": "mesh",
+    "routing": "xy",
+    "flit_width": 128
+  },
+  "workload": {
+    "type": "conv2d",
+    "batch_size": 1,
+    "input_channels": 64,
+    "output_channels": 128,
+    "kernel_size": 3,
+    "input_height": 56,
+    "input_width": 56
+  }
+}

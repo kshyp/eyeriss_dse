@@ -1,0 +1,10 @@
+{
+  "comment": "Simplified BERT-base self-attention + FFN block. No softmax/layernorm/gelu (not modeled). Matmul-heavy, represents NLP/LLM inference.",
+  "workloads": [
+    {"type": "matmul", "batch_size": 1, "input_channels": 768, "output_channels": 768, "input_height": 512, "input_width": 768},
+    {"type": "matmul", "batch_size": 1, "input_channels": 768, "output_channels": 768, "input_height": 512, "input_width": 768},
+    {"type": "matmul", "batch_size": 1, "input_channels": 768, "output_channels": 768, "input_height": 512, "input_width": 768},
+    {"type": "matmul", "batch_size": 1, "input_channels": 768, "output_channels": 3072, "input_height": 512, "input_width": 768},
+    {"type": "matmul", "batch_size": 1, "input_channels": 3072, "output_channels": 768, "input_height": 512, "input_width": 3072}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "comment": "Representative MobileNet-v1 inverted residual block (depthwise separable conv). Tests depthwise_conv + pointwise conv2d (1x1).",
+  "workloads": [
+    {"type": "conv2d",       "batch_size": 1, "input_channels": 128, "output_channels": 256, "kernel_size": 1, "input_height": 28, "input_width": 28, "stride": 1, "padding": 0, "groups": 1},
+    {"type": "depthwise_conv", "batch_size": 1, "input_channels": 256, "output_channels": 256, "kernel_size": 3, "input_height": 28, "input_width": 28, "stride": 2, "padding": 1},
+    {"type": "conv2d",       "batch_size": 1, "input_channels": 256, "output_channels": 512, "kernel_size": 1, "input_height": 14, "input_width": 14, "stride": 1, "padding": 0, "groups": 1}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "comment": "AlexNet (ImageNet) with batch=4. Eyeriss validation workload. Conv2/4/5 use groups=2.",
+  "workloads": [
+    {"type": "conv2d", "batch_size": 4, "input_channels": 3,   "output_channels": 96,  "kernel_size": 11, "input_height": 224, "input_width": 224, "stride": 4, "padding": 2, "groups": 1},
+    {"type": "max_pool2d", "batch_size": 4, "input_channels": 96,  "kernel_size": 3,  "input_height": 56,  "input_width": 56,  "stride": 2, "padding": 0},
+    {"type": "conv2d", "batch_size": 4, "input_channels": 96,  "output_channels": 256, "kernel_size": 5,  "input_height": 27,  "input_width": 27,  "stride": 1, "padding": 2, "groups": 2},
+    {"type": "max_pool2d", "batch_size": 4, "input_channels": 256, "kernel_size": 3,  "input_height": 27,  "input_width": 27,  "stride": 2, "padding": 0},
+    {"type": "conv2d", "batch_size": 4, "input_channels": 256, "output_channels": 384, "kernel_size": 3,  "input_height": 13,  "input_width": 13,  "stride": 1, "padding": 1, "groups": 1},
+    {"type": "conv2d", "batch_size": 4, "input_channels": 384, "output_channels": 384, "kernel_size": 3,  "input_height": 13,  "input_width": 13,  "stride": 1, "padding": 1, "groups": 2},
+    {"type": "conv2d", "batch_size": 4, "input_channels": 384, "output_channels": 256, "kernel_size": 3,  "input_height": 13,  "input_width": 13,  "stride": 1, "padding": 1, "groups": 2},
+    {"type": "max_pool2d", "batch_size": 4, "input_channels": 256, "kernel_size": 3,  "input_height": 13,  "input_width": 13,  "stride": 2, "padding": 0},
+    {"type": "fc",      "batch_size": 4, "input_channels": 9216, "output_channels": 4096},
+    {"type": "fc",      "batch_size": 4, "input_channels": 4096, "output_channels": 4096},
+    {"type": "fc",      "batch_size": 4, "input_channels": 4096, "output_channels": 1000}
+  ]
+}
